@@ -8065,7 +8065,7 @@
 		"fileOriginal": true
 	},
     {
-        "author": "insanity696420",
+        "author": "Insanity (insanity696420)",
         "children": [
             {
                 "name": "worst ever remix of 736367373537",
@@ -8193,6 +8193,15 @@
                 "fileOriginal": true
             },
             {
+                "name": "N3KN1S FG1HT",
+                "date": "Jan 23, 2026",
+				"description": "Reposted On ”Aug 18, 2026”",
+                "url": "https://www.bytebeat.cloud/post/32a1fbea-c93f-4c42-80b9-d11f92a04ba7",
+                "mode": "Floatbeat",
+                "sampleRate": 44100,
+                "codeOriginal": "tt=t*2,ns=x=>sign(sin((t/x|0)**5.6)),j=(x,y)=>x&&atan(tan(t*PI/512*2**(y/12)*1.5**x))+j(x-1,y),((random()-.5)*(1-tt/8192%1)**.7*4+j(((tt>>16&7)+2),[0,5,-3,7][tt>>19&3]))/4*min(.7,(tt/32768%1)*1.4)+sin((tt%32768)**.1*128)*(1-tt/32768%1)**4+((ns(3)+ns(2)/3)*(1-tt/32768%1)*!!(tt&32768)/3*min(1,(tt/32768%1)*7))"
+            },
+            {
                 "name": "sinus and... drums?",
                 "url": "https://www.bytebeat.cloud/post/07084444-6af3-4fd4-933d-bb1f00b95fcc",
                 "mode": "Floatbeat",
@@ -8257,6 +8266,14 @@
                 "sampleRate": 48000,
                 "codeOriginal": "t?0:J=Array(l=12288).fill(x=y=0),d=(s,h)=>(-t/h&2**s-1)/2**s,sns=x=>sin(x+sin(x*2.01)-cos(x/2)),p=S=>sns(t*PI/2**7*(t&65536?1.5:1/3+1)**(t*2%((((j=t/S)>>12&3)^j>>13&3)+((j>>14&7)+1))))*d(((j>>12)%3)+11,S)/S/2,o=max(min(tan((p(2)+p(3)+p(4))*4),1),-1)/4+J[t%l],J[t%l]=o/1.8,(tanh(sin(B=t*PI/512*(1/(t&65536?2:3)+1)**2)/2+sin(B/2)+sin(exp(B/PI*64%256/100))*2)/4+o+(x+=(sin(t*PI/128*(1/(t&65536?2:3)+1)**(t%8))/3-x)/5,y+=(x-y)/5,y)/2)*min(1,t/16384%1*4)**2+tanh(sin((t%16384)**.1*128)*(1-t/16384%1)**4+tanh(sin(((t%16384)+2e3)/(t%16384)-t/60)*4*(1-t/16384%1)**10+(random()-.5)*(1-t/16384%1)**.7)*!!(t&16384))"
             },
+            {
+                "name": "uh oh",
+                "url": "https://www.bytebeat.cloud/post/b92d033f-a01c-465c-ad37-6b19fff2b89d",
+                "mode": "Floatbeat",
+                "date": "Mar 11, 2026",
+                "sampleRate": 35000,
+                "codeOriginal": "(sin(j=t*(1/3+1)**(8-(t>>13&7))*2**(-((t>>17)%6)/12)/8*PI/128)+sin(j*2)+sin(j*4)+sin(j*8)+sin(j*16)+sin(j*64)+sin(j*32)+sin(j*128))/8*(1-t/8192%1)**.3*min(1,t/16384%1*3)**3+(random()-.5)*2*(1-t/4096%1)/2+tanh(sin((t%4096)**.2*32)*'1001001010110010'[t>>12&15]*(1-t/4096%1)**.3*2+(sin((t>>2)**4)+(random()-.5)*2)*2*(1-t/4096%1)/3*'0000100101001000'[t>>12&15])"
+			},
             {
                 "name": "metal hitech",
                 "remix": {
@@ -8568,6 +8585,18 @@
                     "OUT=bc(tanh(out),round(1+abs(sin(t/T*PI/8))**3*8)),",
                     "DISPLAY?thr(`\\nVolume: ${an(OUT)}`,OUT):OUT"
                 ]
+            },
+            {
+                "name": "Unknown object",
+				"url": "https://www.bytebeat.cloud/post/0f369581-67fd-4d4f-9b8e-2103fc7917cd",
+				"description": "BytebeatCloud's Week 40 Submission",
+                "date": "Sep 14, 2026",
+                "mode": "Floatbeat",
+                "sampleRate": 33330,
+                "codeOriginal": [
+					"drm=x=>({k:w=>atan(sin(sqrt(t%w)*1.9)*1.75)*(1-t/w%1)**1.75,s:w=>tanh(sin(sqrt(t%w)*1.9)*(1-t/w%1)**4+(random()-.5)*(1-t/w%1)*cbrt(t/w%1)),h:w=>(sin(t*2)*(1-t/w%1)**8/3+(random()-.5))*(1-t/w%1)**7,0:_=>0})[x],",
+                    "tanh(drm(\"h\")(4096)/1.55+drm(\"k000s00sk000s0s0\"[t>>12&15])(4096)*2)/1.2+((o,i)=>{for(;i<round(3+abs(asin(sin(t*PI/131072)))*10);i++){o+=(x=>atan(tan(x/(t&1?3:2))))(t*PI/(64+i/56)*2**(([0,5,8,10][i&3]-(b=[0,3,4,1][t>>15&3]))/12+floor(i/4)))};return o})(0,0)/12*(t/16384%1)+atan(tan(3*tanh(cos(t*PI/256*2**(-b/12))/(1+(t>>10&31)))))/4"
+				]
             }
         ]
     },
@@ -9147,6 +9176,23 @@
                 "codeOriginal": "t||(f=[0,0,0],lp=(a,c)=>(j=i++,f[j]+=(a-f[j])*c),hp=(a,c)=>a-lp(a,c),st=[],cf=[20,25,31.5,40,50,63,80,100,125,160,200,250,315,400,500,630,800,1e3,1250,1600,2e3,2500,3150,4e3,5e3,6300,8e3].map((v,k)=>(st.push([0,0,0,0]),A=10**([-40,-40,-40,-40,-40,-40,-40,-30,-20,-15,-10,-5,0,4,8,12,15,18,15,12,8,4,0,-2,-4,-6,-8][k]/40),w=2*PI*v/44100,a=w/7,c=-2*cos(w),z=1+a/A,[(1+a*A)/z,c/z,(1-a*A)/z,c/z,(1-a/A)/z]))),i=0,tanh(sin(1.4*sqrt(t%32768)))*exp(-t/4096%8)+hp(random()*(1.4**(-t/512%8)/4)*('00101000001010110000'[t>>12&15]),.6)*2+((l=t%32768,n=l<400?exp(-l/100):l<900?exp(-(l-500)/100)*.8:l<1500?exp(-(l-1e3)/100)*.7:exp(-(l-1500)/1111)/2,s=(random()*2-1)*n,cf.map((x,k)=>(S=st[k],y=x[0]*s+x[1]*S[0]+x[2]*S[1]-x[3]*S[2]-x[4]*S[3],S[1]=S[0],S[0]=s,S[3]=S[2],S[2]=y,s=y)),s/6*(t>>15&1)))"
             },
             {
+                "name": "panic",
+                "url": "https://www.bytebeat.cloud/post/d7d0a90e-abff-4f74-9bf9-7fe5787b83ad",
+                "date": "Jul 24, 2026",
+                "sampleRate": 9500,
+				"c": true,
+                "codeOriginal": "((255*(t>>5&t>>2)&255)/3^4000/((t^t/16+t)&4095|1)+((t/5<<t/2)/5&255)*(-t>>9&7)/600*(t>>5&64))+(((t>>9^(t>>9)-1^1)%13*t)/16*(t>>11&64)&255)/4^(t*(t/(t&16384?t&8192?7+1/2:6:8)&3)&-t>>(t&4096?3:4)&255)/3*(t>>18&1)"
+            },
+            {
+                "name": "if li giv u lemon mak leonarde",
+                "url": "https://www.bytebeat.cloud/post/a4323bc9-dc07-40d2-b1b0-acfaa180c1f1",
+                "date": "Aug 16, 2026",
+				"mode": "Floatbeat",
+                "sampleRate": 48000,
+				"starred": 1,
+                "codeOriginal": "t||(z=[0],lp=(a,c)=>(fi=i++,z[fi]+=(a-z[fi])*c)),i=0,g=t=>tanh(32*sin(t*8)),f=t=>(sin(8*sqrt(t%512))),f=t=>max(min(tanh(2*sin(1.6*sqrt(t/1.5%16384)))*70**(-(t/4096/1.5)%4)*60+sin((t*1.5|7)*(t*1.5|7))*8**(-(t/4096/1.5)%4)*6,1),-1)/2,lp(f(t*(t<=334000?1.2**(-t/64000)*32:(t/1.5>>14&1)?0.2:1))/2+tanh(2*sin(2*sqrt(t/1.5%16384)))*exp(-(t/4096/1.5)%4)/2+((t/128*2**(((t/2000&3)*(t/4000&7)*2)/12))&1)*((t/16384/1.5&15)==5?1:0)/8*(t<=334000?0:1),min(1,t/(2**20)))"
+            },
+            {
                 "name": "unsigned byte song",
                 "url": "https://bytebeat.cloud/post/ffde2dd2-8460-41d9-ba28-2a9c977f515e",
                 "date": "Aug 26, 2026",
@@ -9170,14 +9216,47 @@
 			},
             {
 				"name": "boi",
-                "url": "https://bytebeat.cloud/post/05369a99-ba44-4ee6-adc6-d050114dbcf8",
+                "url": "https://www.bytebeat.cloud/post/48891c89-32ae-4946-b85a-681c09a6eb44",
                 "date": "Sep 10, 2026",
 				"mode": "Floatbeat",
 				"sampleRate": 48000,
 				"starred": 2,
                 "codeOriginal": "t*=1.4,t||(F=[],f=0,lp=(a,c)=>(i=f++,F[i]??=0,F[i]+=(a-F[i])*c)),f=0,a=t/64*2**(([-2,1,6,5,5,6,1,-3][t>>15&7])/12),atan(tanh(2*tanh(lp(lp(tanh(sin(a*PI)-cos(a/4*PI*(t&(t>>12&7)))*1.2**(-t/8192%4)*4)/2,.3),.1)*4+.4)*2+(sin(a/2*PI-cos(a*PI*2)*2)/2*exp(-t/4096%4)*4)*(((t>>14|t>>10)%(t>>13&9))&1)*8)+tanh(((t>>6&1)*(t/1.5>>5&1))*((t>>16&3)==3?3:8)**(-t/((t>>16&3)==3?4096:8192)%4)*32+cbrt(sin(sqrt(t%16384)))*8-sin(8*a+cos(a*PI))*2.2**(t/8192%4))*2**(-t/((t>>16&3)==3?4096:8192)%4)*8*(t>>19&1)+max(min(tanh(2*sin(1.6*sqrt(t%32768)))*70**(-(t/8192)%4)*60+sin((t*1.5|7)*(t*1.5|7))*8**(-(t/8192)%4)*6,1),-1)/2*(t>>15&1)*3)/2"
+			},
+            {
+                "url": "https://www.bytebeat.cloud/post/621b272c-0b9a-44db-8953-8094537bdaf9",
+                "date": "Sep 18, 2026",
+				"mode": "Floatbeat",
+				"sampleRate": 48000,
+				"starred": 2,
+                "codeOriginal": "t||(m=32767.5,b=Array(m+.5).fill(0),r=0,F=[],f=0,lp=(a,c)=>(i=f++,F[i]??=0,F[i]+=(a-F[i])*c)),rv=(x,w=.5,f=.9,d=.9)=>(i=t&m,y=(b[(i-1231)&m]+b[(i-2347)&m]+b[(i-3571)&m]+b[(i-4801)&m])/4,r+=(y-r)*d,b[i]=x+r*f,x*(1-w)+y*w),A=t/64*2**(([1,3,5,7][((t>>17&t>>15)-(t>>15&7)^(t>>14)+(t>>15|t>>13)/2)&3])/12),C=t=>tanh(sin(A/2+cos(A*PI)*64**(-t/16384%4)+sin(A*4)*1.5**(-t/8192%8))*(sin(t/(2**15)*PI)*16**(-t/8192%4)+.6)*2**(-t/8192%4))/4,rv((sin(cos(t/31+sin(t/10e3)*16)+cos(t/PI/16)*8-sin(t/1e4*sqrt(14))*32)/4)/8)*16**(t/65536%4)/8192+rv(((C(t*4)+C(t+2048)+C(t/2+4096)+C(t/4+6144))*sin(t/2**19)**2)/2)"
+			},
+            {
+                "url": "https://www.bytebeat.cloud/post/b9a1ed6c-656f-40e1-93f2-f3c6bed24815",
+                "date": "Oct 16, 2026",
+				"mode": "Floatbeat",
+				"sampleRate": 48000,
+                "codeOriginal": "A=1.5**(-t/(2**(12-\"01000011110000000100001111000011\"[t*1.25>>14&31]))*1.25%4),g=t=>tanh(sin(t/512*PI*2**((-'05054444'[t*1.25>>15&7])/12-5**(-t/4096*1.25%4)/1e4))*2)*(-t*1.25>>14&1)||0,g(g(t)*2e3)*1.2**(-t/4096*1.25%4)/2+((t/128*2**([-5,0,3][\"111100221111111111110022111111221111002211111111111100221111111\"[t*1.25>>13&63]]/12)+10**(-t/4096*1.25%4)*8*((t*1.25>>14&15)==15))%2-1||0)/4*A*2"
+			},
+            {
+				"name": "malfunctin",
+                "url": "https://www.bytebeat.cloud/post/dd235777-60a2-4972-a764-3d76aaf09f9a",
+                "date": "Nov 15, 2026",
+				"mode": "Floatbeat",
+				"sampleRate": 34000,
+				"starred": 2,
+                "codeOriginal": "atan(sin(2*sqrt(t%16384))*10**(-t/8192%2)+tanh(2*sin(sqrt(t%16384)*PI))*10**(-t/8192%2)*cos((t|1)>>(t/((t>>12&7|1)+(t>>17&1))|1))*4**(t/8192%2)/10*'11111100000000110000110000000000110011000000001100001100000000001111110000101011000011000000101011001100000010110010110000000000'[t>>11&127]*15+random()/2*'00001000000010000000100000001001'[t>>12&31]+(t/16384*(t>>3&15|1)*(1<<((t>>15^t>>14^(-t>>13))&(t>>14&1?5:3))))%1*exp(t/4096%4)/20-.5)*4"
+			},
+            {
+				"name": "1000 Terajoules",
+                "url": "https://www.bytebeat.cloud/post/bc6dd370-1e89-42af-b4f5-3ab2b4a17b0d",
+                "date": "Nov 21, 2026",
+				"mode": "Floatbeat",
+				"sampleRate": 48000,
+				"starred": 2,
+                "codeOriginal": "z=48e3,t||(F=[],f=0,lp=(a,c,q)=>(i=f++,F[i]??=[0,0],F[i][0]+=c*F[i][1],F[i][1]+=c*(a-F[i][0]-q*F[i][1]),F[i][0]),bl=Array(z).fill(0),p=0),f=0,s=(sin(t/1024*PI*((t>>15&7|t>>13)&7)&7-cos(t/116)*((t>>15&13|t>>12)&7))*(t>>17&1?1:1.5)**(t/16384%4)),r=(p-12e3+z)%z,l=s+bl[r]*.7,bl[p]=l/2,p=(p+1)%z,lp(bl[r],min(t/4e6,.4),1)"
 			}
-                ]
+        ]
     },
     {
         "author": "pck404",
@@ -9692,6 +9771,15 @@
                 "codeOriginal": "t2=t/2,[127*sinf(t/4)%256*(t%16384/16384)^128|t>>8^128^tanh((sinf(t2*3)+sinf(t2*[7,6,5,4][[t>>17]%4])+sinf(t2*2))*2)*128|1/sinf(sqrt(2e3*(t&8191)))*[1,0,0,0,1,0,0,1,1,0,0,1,1,0,1,0][[t>>13]%16],(127*sinf(t/4)%256*(t%16384/16384)^128|t>>8^128^tanh((sinf(t2*3)+sinf(t2*[7,6,5,4][[t>>17]%4])+sinf(t2*2))*2)*128|1/sinf(sqrt(2e3*(t&8191)))*[1,0,0,0,1,0,0,1,1,0,0,1,1,0,1,0][[t>>13]%16])*1.23]"
             },
             {
+                "name": "asdasdasd im out of ideas but i made this",
+                "url": "https://www.reddit.com/r/bytebeat/comments/1qibd7u/asdasdasd_im_out_of_ideas_but_i_made_this/",
+                "date": "Jan 20, 2026",
+                "sampleRate": 61000,
+                "stereo": true,
+                "exotic": true,
+                "codeOriginal": "a=t^t*1.01>>2^t*2+(t^t*1.01>>2^t*2)*2, [a%256*(1-cosf(t%65536/[128,128,64,64,32,Infinity,Infinity,Infinity,8,8,16,16,32,32,48,48][[t>>13]%16]))|a%256*(1-t%8192/8192)*[0,0,0,0,0,1,1,1,0][[t>>13]%16]|(1272*sinf(random()*127))%256*(1-cosf(t%16384/64))*[0,0,1,0][[t>>14]%4]|3/sinf(cbrt(18e7*(t&8191)))*[1,0,0,0,1,0,0,0,1,0,0,0,1,0,0,0,1,0,0,0,1,0,0,0,1,0,0,1,1,0,1,0][[t>>13]%32]|127*sinf(t/4)%256*(t%16384/16384)^128,(a%256*(1-cosf(t%65536/[128,128,64,64,32,Infinity,Infinity,Infinity,8,8,16,16,32,32,48,48][[t>>13]%16]))|a%256*(1-t%8192/8192)*[0,0,0,0,0,1,1,1,0][[t>>13]%16]|(1272*sinf(random()*127))%256*(1-cosf(t%16384/64))*[0,0,1,0][[t>>14]%4]|3/sinf(cbrt(18e7*(t&8191)))*[1,0,0,0,1,0,0,0,1,0,0,0,1,0,0,0,1,0,0,0,1,0,0,0,1,0,0,1,1,0,1,0][[t>>13]%32]|127*sinf(t/4)%256*(t%16384/16384)^128)*1.01]"
+            },
+            {
                 "name": "NaN-step",
                 "mode": "Floatbeat",
                 "url": "https://www.reddit.com/r/bytebeat/comments/1qvuw75/nanstep/",
@@ -9743,6 +9831,19 @@
                 ]
             },
             {
+                "name": "yeah",
+                "mode": "Floatbeat",
+                "url": "https://www.reddit.com/r/bytebeat/comments/1rvr2lj/yeah/",
+                "date": "Mar 16, 2026",
+                "sampleRate": 48000,
+                "exotic": true,
+                "starred": 1,
+                "codeOriginal": [
+                    "i=0,",
+                    "v=f=>i?min(max(f)):atan(tanh(f)),x=[128,32,128,128,128,32,128,128,128,128,128,64,128,32,128,64][[t>>14]%16],v((sin(sin(sin(sinf(t)*'10'[[t>>9]%2]+sinf(t*6)*'01'[[t>>9]%2]*3+tanf(t/8)*5)*sinf(t/x)*2+sinf(t/4)*sinf(t/x)*8)*sinf(t/x)*3+sinf(t/4)*sinf(t/x)*sinf(t/1024)*4)/2+tan(sinf(sqrt(5e3*(t&32767)))*exp(1-t%32767/1032))*2+tanh(sinf(random()*32))%256*exp(1-t%32768/16276)/2+tanh(sinf(t**sin(t*1.5>>1)))%256*exp(1-t%8192/2192)/2+tanh(tan(sinf(sqrt(10e3*(t&16383)))%256*exp(1-t%16384/1638))+sinf(t**sin(t*1.5>>2))%256*(1-t%16384/16384))*'0010'[[t>>14]%4]+sinf(t**sin(t*1.5))%256*exp(1-t%16384/16384)*'01'[[t>>14]%2]/5+sinf(t/4)%256*(t%32768/32768)/2)/1.6)*1.2"
+                ]
+            },
+            {
                 "name": "aa",
                 "mode": "Floatbeat",
                 "url": "https://www.reddit.com/r/bytebeat/comments/1s58n0j/aa/",
@@ -9754,6 +9855,24 @@
                     "h=(f,v)=>(a=[1.25,1.25,1.2,1.25][[t>>16]%4],z=[1,.94,1.25,1.115][[t>>16]%4]*f*[1,a*.998,1.501][[t>>v>>0]%3]/2,x=(exp(t%16384/16384)*317*20*z*'1'[[t>>14]%4])||t*z,atan(tanf(x))/2),",
 "((h(2,12)/3+h(1,0)/2)%256*exp(t%32768/8192)/2+tanh(sinf(t*[1,.94,1.25,1.115][[t>>16]%4]/4)%256*exp(t%32768/7192)/3)/1.2+tanh(sinf(t*[1,.94,1.25,1.115][[t>>16]%4]/2)%256*exp(t%32768/7192)/3)/4.2+tan(sinf(sqrt(5e3*(t&8191)))*'1000'[[t>>13]%4]%256*exp(1-t%8192/1029))*5+(sinf(sqrt(5e3*(t&16383)))%256*exp(1-t%16384/1632)*2+tanh(sinf(t**sin(t*1.5>>1)))%255*exp(1-t%16384/2632))*'0010'[[t>>14]%4])*3"
                 ]
+            },
+            {
+                "name": "idk what to name this a3erawrui329mju5982ub98",
+                "mode": "Floatbeat",
+                "url": "https://www.reddit.com/r/bytebeat/comments/1s6bqo6/idk_what_to_name_this_a3erawrui329mju5982ub98/",
+                "date": "Mar 28, 2026",
+                "sampleRate": 48000,
+                "exotic": true,
+                "starred": 1,
+                "codeOriginal": [
+                    "e=x=>sinf(t/1.03*1.17*x*2)%256*(1-t*([2,2,2][[t>>13]%16]||.125)%16384/19384)%256*(1-t%4095/6192)*2,",
+                    "s=x=>(e(1*x)),",
+                    "z=b=>s([1.03,1.3,1.55,1.94][[t>>13]%16]*b||1.94*b)/2,",
+                    "d=zz=>(sinf(t/1.03*1.17*1.95*zz)+sinf(t/1.03*1.17*1.95*zz*1.5)+sinf(t/1.03*1.17*1.95*.8*zz))/4,",
+                    "l=12e3,",
+                    "t?0:A=Array(l).fill(0),",
+                    "((A[t%l]=((z(1)+z(.5)/5)/2)+A[t%l]/2+(d(1.5*2)/7+d(1.5))%256*(1-t%8192/8192)*\"1101\"[[t>>13]%4]*\"01\"[[t>>15]%2])+sinf(sqrt(17e5*exp(1-t%8192/422)))*\"1001000101010000\"[[t>>13]%16]/2+sinf(random()*2)%256*(1-t%8192/8192)+sinf(t**sin(822*exp(1-t%16384/8634)*2>>1))%256*exp(1-t%16384/3819)/2*\"0011\"[[t>>13]%4]/4+sinf(random()*8)*(1-t%8192/8192)+sinf(sqrt(10e4*exp(1-t*1.03*1.14*16*[1,1.12,.84,.94][[t>>17]%4]%16384/1624)))/4)/2"
+				]
             }
         ]
     },
