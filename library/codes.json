@@ -8939,6 +8939,59 @@
 			}
 		]
 	},
+	{
+		"author": "AdjectiveNounNumber (Salty_Formal5291)",
+		"children": [
+			{
+				"name": "fingertips",
+				"url": "https://reddit.com//r/bytebeat/comments/1p97qa5/fingertips/",
+				"date": "Nov 28, 2025",
+				"sampleRate": 55700,
+				"codeOriginal": "s=p=>t/3%p>5-sin(t/2**16)*2?0:100,s(100)|s(80)|s(60.3+(-t>>18&1)*6)"
+			},
+			{
+				"name": "Call Of The Wilderness",
+				"url": "https://reddit.com/r/bytebeat/comments/1qf2yal/call_of_the_wilderness/",
+				"date": "Jan 16, 2026",
+				"sampleRate": 48000,
+				"codeOriginal": [
+					"F=q=>2**((n=Math.log2(q)*12,",
+                    "o=Math.floor(n/12),",
+                    "d=n-o*12,",
+                    "(o*12+[0,2,4,5,7,9,11].reduce((a,b)=>Math.abs(b-d)<Math.abs(a-d)?b:a)))/12)",
+                    ",s=t*F((((-t>>6&t>>8)/32)>>1))*2**((4-round(max(log2(t/2),13)-.5))/12)/3,((s&255)/2)+(t*2**((4-round(max(log2(t/2),13)-.5))/12)&63)+(t*2**((-3-round(max(log2(t/2),13)-.5))/12)&63)"
+				]
+			},
+			{
+				"name": "Operator of Fifths",
+				"url": "https://www.reddit.com/r/bytebeat/comments/1qsfgkv/operator_of_fifths/",
+				"date": "Jan 31, 2026",
+				"sampleRate": 48000,
+				"codeOriginal": [
+					"N=10,t?0:d=0,n=1+((t>>14|t>>12^t>>13)& // you can change the & to any operator and it will make a different melody",
+                    "(1+((-t>>13)&7)))%12,A=Array(n).fill(0).map((_,i)=>1.5**i*2**('0153'[t>>16&3]/12)/1.5).reduce((a,c)=>a+((t*c)%256),0)/(3+n/2)-(n-1)*8.5,d=((d*N)+A||0)/(N+1),d"
+				]
+			},
+			{
+				"name": "i am becoming a pro",
+				"url": "https://www.reddit.com/r/bytebeat/comments/1t8t8m2/i_am_becoming_a_pro/",
+				"date": "May 10, 2026",
+				"mode": "Floatbeat",
+				"sampleRate": 32000,
+				"slow": true,
+				"codeOriginal": "a=t=>(w=((t*2**(([[10,7,3,0],[7,3,2,-2],[10,8,3,0],[5,2,0,-2]][t*1.64>>17&3][t&3])/12)*'1100110010110011'[t*1.64>>12&15]*1.51||0)%256)/3)*(t>0),r=(t,d=1.1)=>{x=0;for(j=0;j<60;j++)x+=a(t-j**1.1*1187)/(d**j);return x},t||(J=K=L=0),J=(J*4+r(t)+a(t)*1.5)/6,K=(K*3+J)/4,L=(L+K)/2,L/256-1"
+			},
+			{
+				"name": "Something interesting",
+				"url": "https://www.bytebeat.cloud/post/fe2046d6-aba9-4df2-872c-82c88e2e4459",
+				"date": "Oct 3, 2026",
+				"mode": "Floatbeat",
+				"sampleRate": 48000,
+				"file": "SaltyFormal.js",
+				"fileOriginal": true
+			}
+		]
+	},
 		  {
 			  "author": "vasz200",
 			  "children": [
@@ -10325,39 +10378,6 @@
 			}
         ]
     },
-	{
-		"author": "AdjectiveNounNumber (Salty_Formal5291)",
-		"children": [
-			{
-				"name": "Operator of Fifths",
-				"url": "https://www.reddit.com/r/bytebeat/comments/1qsfgkv/operator_of_fifths/",
-				"date": "Jan 31, 2026",
-				"sampleRate": 48000,
-				"codeOriginal": [
-					"N=10,t?0:d=0,n=1+((t>>14|t>>12^t>>13)& // you can change the & to any operator and it will make a different melody",
-                    "(1+((-t>>13)&7)))%12,A=Array(n).fill(0).map((_,i)=>1.5**i*2**('0153'[t>>16&3]/12)/1.5).reduce((a,c)=>a+((t*c)%256),0)/(3+n/2)-(n-1)*8.5,d=((d*N)+A||0)/(N+1),d"
-				]
-			},
-			{
-				"name": "i am becoming a pro",
-				"url": "https://www.reddit.com/r/bytebeat/comments/1t8t8m2/i_am_becoming_a_pro/",
-				"date": "May 10, 2026",
-				"mode": "Floatbeat",
-				"sampleRate": 32000,
-				"slow": true,
-				"codeOriginal": "a=t=>(w=((t*2**(([[10,7,3,0],[7,3,2,-2],[10,8,3,0],[5,2,0,-2]][t*1.64>>17&3][t&3])/12)*'1100110010110011'[t*1.64>>12&15]*1.51||0)%256)/3)*(t>0),r=(t,d=1.1)=>{x=0;for(j=0;j<60;j++)x+=a(t-j**1.1*1187)/(d**j);return x},t||(J=K=L=0),J=(J*4+r(t)+a(t)*1.5)/6,K=(K*3+J)/4,L=(L+K)/2,L/256-1"
-			},
-			{
-				"name": "Something interesting",
-				"url": "https://www.bytebeat.cloud/post/fe2046d6-aba9-4df2-872c-82c88e2e4459",
-				"date": "Oct 3, 2026",
-				"mode": "Floatbeat",
-				"sampleRate": 48000,
-				"file": "SaltyFormal.js",
-				"fileOriginal": true
-			}
-		]
-	},
     {
         "author": "Slinx92 (RealZynx92)",
         "name": "stereo chords based on 0b5vr's 128 voices generator",
@@ -11695,6 +11715,40 @@
         "codeOriginal": "c3=4.1,d3=4.6,a3=6.9,asharp3=7.4,c4=c3*2,d4=d3*2,melody=t*([asharp3,asharp3,0,d4,c4,c4,asharp3,asharp3,a3,a3,0,d4,c4,c4,a3,a3,asharp3,asharp3,0,d4,c4,c4,asharp3,asharp3,a3,a3,0,a3,c4,asharp3,0,a3][(t>>10)%32])%256, kick=(sqrt(40000*(t/1%4096))&128)%256, hihat=((t*(t)*t>>12)&255)*\"0000000100000001\"[(t/2048*8|0)%16]/3,(melody+kick+hihat)/2",
         "codeMinified": "c=8.2,d=9.2,a=6.9,A=7.4,((t*eval('AA dccAAaa dccaaAA dccAAaa acA a'[t>>10&31])&255)+(sqrt(4e4*(t%4096))&128)+((t*t*t>>12)&255)*((t>>8&7)==7)/3)/2"
             }
+        ] 
+    },
+    {
+        "author": "fin",
+        "children": [
+            {
+                "name": "Badinerie - Flute",
+                "url": "https://www.bytebeat.cloud/post/f29db98f-55d2-44b7-96f2-b90b1c7af2b7",
+                "date": "Jun 30, 2026",
+				"sampleRate": 32000,
+				"starred": 2,
+				"big": true,
+                "file": "fin.js",
+		        "fileOriginal": true
+			},
+            {
+                "name": "Swan",
+                "url": "https://www.bytebeat.cloud/post/0e3654f4-1078-4d89-8ba7-8f6bca3d63c6",
+                "date": "Jun 30, 2026",
+				"sampleRate": 32000,
+				"starred": 1,
+				"big": true,
+                "file": "fin-1.js",
+		        "fileOriginal": true
+			},
+            {
+                "name": "Badinerie - Cello",
+                "url": "https://www.bytebeat.cloud/post/e7b51b59-dac2-461e-90f8-ee107ed04601",
+                "date": "Jul 1, 2026",
+				"sampleRate": 32000,
+				"big": true,
+                "file": "fin-2.js",
+		        "fileOriginal": true
+			}
         ] 
     },
     {
