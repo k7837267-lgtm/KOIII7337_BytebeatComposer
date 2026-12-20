@@ -2964,6 +2964,133 @@
         "sampleRate": 11025,
         "codeOriginal": "(((((((t*[4,4.2,3.55,4.2][(t>>13) % 4]/([2,1][(t>>11) % 2]))%128 + (25000/log10(t%4096))/5)%256 / 2) * 1 + sin(t/[5,4.75,5.8,4.75][(t>>13) % 4]/4)*((100+(t % 4096))/60)+64) | t>>11)%256 * -(t & 2**19 ? (t & 2**15 & 2**13 ? (2**floor(log2(1 / (1-((t%2**19)/2**19))))) : (1-((t % 2**15)>>10))) : 2**floor(log2(1 / (1-((t%2**19)/2**19)))))) ^ random()*(50000/((t+4096)%8192)) ^ ((t>>18 & t>>17 & t>>16 & 1) ? random()*((t>>8)%256) : 255)/3)"
     },
+	{
+		"author": "hcdphobe",
+		"children": [
+			{
+				"name": "siren",
+				"url": "https://dollchan.net/btb/res/163.html#164",
+				"date": "Aug 28, 2022",
+				"sampleRate": 44100,
+				"codeOriginal": "t*=20,[1,1,1,2,3.5,4.1,2.51,1.9][t>>11&7]*t/128*(-t>>16&15)%+(t>>10)"
+			},
+			{
+				"name": "my pwm song here XD",
+				"url": "https://dollchan.net/btb/res/163.html#434",
+				"date": "Feb 20, 2023",
+				"sampleRate": 22050,
+				"codeOriginal": "this.gc??=0,gc+=1.2,w=c=>(gc*((gc>>12&3|gc>>13&3&gc>>14&3|-gc>>15&3)/((gc>>12&3)+3)/c)&127)+32&128,w(2)/2+w(1)/2+w(.5)/2"
+			},
+			{
+				"name": "47c",
+				"url": "https://dollchan.net/btb/res/163.html#518",
+				"date": "Mar 3, 2023",
+				"sampleRate": 44100,
+				"codeOriginal": "w=t/2*(-t>>19&3|t>>13&3)/(2+(t>>14&3)),w|w*1.01"
+			},
+			{
+				"name": "C24 harmony",
+				"remix": {
+					"author": "miiro",
+					"name": "Sierpinski harmony",
+					"url": "https://youtu.be/qlrs2Vorw2Y?t=2m14s"
+				},
+				"url": "https://dollchan.net/btb/res/163.html#518",
+				"date": "Mar 4, 2023",
+				"codeOriginal": "5*t&t>>6|3*t&t>>7|7*t&t>>4|9*t&t>>10"
+			},
+			{
+				"name": "The Hodic",
+				"url": "https://dollchan.net/btb/res/163.html#528",
+				"date": "Mar 6, 2023",
+				"sampleRate": 44100,
+				"codeOriginal": "t/=1.2,b=e=>t/e*1.503*(t>>12&3^(-t>>15)%4)*(((t>>18)%4)+1)&255,s=e=>t/e*1.503*(((t>>18)%4)+1)&255,((b(1)/5+b(2.01)/5+b(4.01)/4+s(4)/5+s(2)/5)/1.2+sin(1000/(t%16384+256)**.04)*48)/1.4+48"
+			},
+			{
+				"name": "TΣLΣѴISIФИ",
+				"remix": {
+					"author": "Chasyxx",
+					"name": "Game (C R O S S)",
+					"url": "https://www.reddit.com/r/bytebeat/comments/vs8dtg/game_c_r_o_s_s/"
+				},
+				"url": "https://dollchan.net/btb/res/163.html#680",
+				"date": "Mar 22, 2023",
+				"sampleRate": 32000,
+				"codeOriginal": "t*=12288/32e3,l=t/16384,k=t*[1.02,1.215,1.53,1.53,1.02,1.215,1.53,1.36][(t>>15)%8]>>1,y=(k)%63,g=(k)%64,v=32*random()*(1-(1&t>>10))+(t*[sin(t>>4),sin(t>>1)][(t>>13)%2]&-t>>7&63),e=((l>16)*4*(t*[1.025,.5125,.765,0,0,0,0,0,1.22,.61,.91,0,0,0,0,0,1.1425,.57125,.8625,0,0,0,0,0,.8625,.57125,1.725,0,0,0,0,0][(t>>12)%32]&16)),((l<31||l>32)*(k/2%64+(y+g)*(t>>12&1|((t&16384)?(8-t>>10&1):0)))+(random()*((t>>8)%64))*(l>15&&l<16||l>31&&l<32)+e+((l>32&&l<63.5)||l>64)*((3e3/(t&(l>58?l>60?l>62?l>63?l>64?8191:1023:2047:4095:8191:16383))&1)*96)+((k*2<<(t>>8&1))%64)*(l>32)+(l>64)*v*1.4)/2"
+			},
+			{
+				"name": "0xc0000034",
+				"url": "https://dollchan.net/btb/res/163.html#685",
+				"date": "Mar 25, 2023",
+				"sampleRate": 44100,
+				"codeOriginal": "z=0xc0000034,k=4096,u=2*t*1.5**[6,5,4,5][t>>15&3]*z/k&127,v=2*t*1.5**[5,6,5,6,5,6,4,5][t>>13&7]*z/k&127,u+v"
+			},
+			{
+				"name": "engine sawer",
+				"url": "https://dollchan.net/btb/res/163.html#989",
+				"date": "May 2, 2023",
+				"sampleRate": 44100,
+				"mode": "Signed Bytebeat",
+				"codeOriginal": "tan(t>>(t/125)*t>>9)"
+			},
+			{
+				"name": "rOkanroll.BIO",
+				"url": "https://dollchan.net/btb/res/163.html#1072",
+				"date": "May 24, 2023",
+				"codeOriginal": "t<<=2,z=[0.035,.23,.44,.65][t>>15&3],7.85*t*2**z/12^64^48*sin(t/65536*PI)|t>>(t&16384?5:6)|(random()*255|t>>6)*(t>>14&1)^(125555/(t&(t&16384?4095:8191))**.01)"
+			},
+			{
+				"name": "Maidware",
+				"url": "https://dollchan.net/btb/res/163.html#1105",
+				"date": "May 28, 2023",
+				"sampleRate": 32000,
+				"codeOriginal": "z=t/.9,v=w=>(((z*w)<<(z*w&1))+(z/1.01*w)>>(z*w&3))&255,(v(6+(z>>17&1)+(z>>15&7)))*(sin(9e3/(8192+z%32768)))/1.4+((((t*.996&1)-1)&&24)+(48*random()))*(-z&16383)/8992*(1==(z>>14&3))"
+			},
+			{
+				"name": "Delclum",
+				"url": "https://dollchan.net/btb/res/163.html#3446",
+				"date": "May 2, 2024",
+				"sampleRate": 8268.75,
+				"codeOriginal": "t/=4.3,u='VWXZABCDEFFGJHKMNOPQRSUU',e=r=>u.charCodeAt(t/r%u.length)*10.1-132,e(.5)<<e(64)"
+			},
+			{
+				"name": "the song, made for fourth of july",
+				"url": "https://dollchan.net/btb/res/163.html#3898",
+				"date": "Jul 4, 2024",
+				"sampleRate": 32000,
+				"mode": "Signed Bytebeat",
+				"codeOriginal": "t||(a=b=0),r=t/1.2,e=(t*2**(([-7,5,-7,5,0,-12,-4,2][r>>12&7]-12)/12)%128+((r>>9&7)==0?16:32)&128)/exp(r%4096/2048),a+=(e-a)/256,b+=(e-a-b)"
+			},
+			{
+				"name": "Ta Te An Di",
+				"url": "https://dollchan.net/btb/res/163.html#4417",
+				"date": "Sep 11, 2024",
+				"sampleRate": 32768,
+				"mode": "Signed Bytebeat",
+				"codeOriginal": "t||(a=b=d=0),d+=(exp(t%8192/2**11.5)-d)/32,clamp=m=>min(127,max(-127,m)),c=m=>{m==NaN?-9e9:m,output=0;for(let i=1;i<(2+(t>>16&3)+(t>>18&3));i++){output+=(t/4.15*i*2**(m/12)&64)/i/d};return output/2},o=c([9,4,2,4][t>>13&3])+(sin((t>>2|0)**3)>.5?32:0)/exp((t+16384)%32768/2**9.5),a+=(e=o-a)/256,b+=(e*2-b),clamp(b)"
+			},
+			{
+				"name": "Radatad",
+				"url": "https://dollchan.net/btb/res/163.html#4417",
+				"date": "Oct 22, 2024",
+				"sampleRate": 48000,
+				"mode": "Floatbeat",
+				"codeOriginal": "t||($=$$=$a=$b=0),G=R=>4*t*16384/48e3*2**(R/12),f=(R,S)=>{g=0;R[S].forEach(_=>(V=G(_)*PI/128,g+=sin(sin(V)+V*2)*32));return g;},l=1.15*t/3,v=G(y=[5,1,6,1,7,1,8,1,3,0,6,0,7,0,8,0,-2,5,6,5,7,5,8,5,-2,1,6,1,7,1,8,1][l>>12&31]-5),(F=$+=$$+=((v%64-(v-l/64*(1+!(-l&114688)*!!(l&12288)))%128)-$/2-$$*1)/9,Q=($a+=$b+=(random()-.5-$a/3-$b)/4)*(1/exp((l+8192)%16384/512)*3%1)*2,sin(sin(v*PI/128)-F/(32+l/16%256)/2)*32+sin(cbrt(l%4096)*8)*32*(l/8192%1-1)+random()*((l/8192+.5)%1-1)**5*64+f([[-4,0,8],[-5,-2,7],[-4,-7.04,5],[1,-11,5]],[3&l>>15])*(l%8192)/8e3+Q*64)/128"
+			},
+			{
+				"name": "Squarelodybass",
+				"remix": {
+					"author": "hcdphobe",
+					"name": "short melody of 24 oras",
+					"url": "https://www.reddit.com/r/bytebeat/comments/vrn5o6/short_melody_of_24_oras/"
+				},
+				"url": "https://dollchan.net/btb/res/163.html#8950",
+				"date": "Aug 29, 2025",
+				"sampleRate": 44100,
+				"codeOriginal": "u=t,(t>>=1)||(a=b=c=d=0),((t*(t%25)|t>>6)&48)+(((t>>5&255)*(t>>3&127)*(t&8192&&t)|t>>6)&192)+(t*4*2**((1&u?[a=16,13,18,16,b=15,8,11,10,c=8,6,3,1,d=1,3,-4,1][15&t>>12]:[a,b,c,d+12][3&t>>14]-(4096&t?36:48))/12)&128)"
+			}
+		]
+	},
     {
         "author": "Decent-Manager-6169",
         "children": [
