@@ -722,7 +722,7 @@
         "children": [
             {
                 "name": "Arpeggios",
-                "description": "Minification Requested By PrincessPriscillaPT",
+                "description": "Minified By PrincessPriscillaPT",
                 "url": "https://reddit.com/r/bytebeat/comments/jm7a7e/arpeggios/",
                 "date": "Nov 1, 2020",
                 "sampleRate": 44100,
@@ -734,11 +734,11 @@
 "][floor(t/2048)%24 + floor(t/8192)%8] - 1",
 ");"
                 ],
-                "codeMinified": "t*2**(([0,3,7,12,19,12,7,3,-12,7,12,15,0,7,12,14,-4,3,12,15,20,24,27,19,-12,7,12,15,0,7,12,14][((t>>11)%24+(t>>13&7))&31]-1)/12)"
+                "codeMinified": "t*2**((\",/38?83/ 38;,38:(/8;@DG? 38;,38:\".charCodeAt(((t>>11)%24+(t>>13&7))&31)-44-1)/12)"
             },
             {
                 "name": "pentatonics",
-                "description": "Minification Requested By PrincessPriscillaPT",
+                "description": "Minified By PrincessPriscillaPT",
                 "url": "https://reddit.com/r/bytebeat/comments/jmaj6d/pentatonics/",
                 "date": "Nov 1, 2020",
                 "sampleRate": 44100,
@@ -755,7 +755,7 @@
 "",
 ") * 2 | (t >> (t / 8192));"
                 ],
-               "codeMinified": "t*2**(([0,3,5,7,10,12,15,17,19,22,24,22,19,17,15,12,10,7,5,3,0,-2,-5,-7,-9,-12,-14,-17,-19,-21,-24,-26,-24,-21,-19,-17,-14,-12,-9,-7,-5,-2][(t>>13)%42]-1)/12)*2|t>>(t>>13)"
+               "codeMinified": "t*2**((\":=?ADFIKMPRPMKIFDA?=:8531.,)'%\" \"%'),.1358\".charCodeAt((t>>13)%42)-46-1)/12)|t>>(t>>13)"
             }
         ]
     },
@@ -1649,7 +1649,11 @@
         "author": "Pestis",
         "children": [
             {
-                "name": "Cracklebass",
+                "name": "Cracklebass [141 BPM bytebeat edit]",
+				"cover": {
+					"name": "brainlez Coders! - cracklebass",
+					"url": "https://www.youtube.com/watch?v=KcmTcYuxp9w"
+				},
                 "url": "https://demozoo.org/music/305285/",
                 "date": "Feb 12, 2022",
                 "starred": 1,
@@ -2941,6 +2945,11 @@
         "mode": "Signed Bytebeat",
         "name": "yet another remix of ripthisentry.txt",
         "url": "https://www.reddit.com/r/bytebeat/comments/w6jkl9/yet_another_remix_of_ripthisentrytxt/",
+		"remix": {
+			"author": "raphaelgoulart",
+			"name": "ripthisentry.txt, tune#3",
+			"url": "https://battleofthebits.com/arena/Entry/ripthisentry.txt/32559/"
+		},
         "date": "Jul 24, 2022",
         "sampleRate": 100000,
         "codeOriginal": "t/=32,n=3&0x4FB64A6AFECDEFDC>>(-t>>8&30),a=t=>sin(t*PI/128)*64,g=(x,y)=>0===y?x:g(a(x),y-1),b=t=>(g(t*255/256,4)+g(t*255/255,2)+g(t*257/256,3))/2,j=b(g(t*2*n,2)*(t/49152)+t*2*n),k=(x,y,z)=>x/(t%y)&z,l=j+k(2e4,4096,40)-k(1e4,2048,50),l=l>127?127:l<-128?-128:l"
@@ -4190,8 +4199,9 @@
                 "url": "https://www.reddit.com/r/bytebeat_2/comments/1ngbns9/the_unicode_show/",
                 "date": "Sep 13, 2025",
                 "mode": "Floatbeat",
+				"sampleRate": 32000,
                 "big": true,
-                "file": "chasyxx3.js",
+                "file": "chasyxx3V2.js",
                 "fileOriginal": true
             }
         ]
@@ -4991,12 +5001,17 @@
     {
         "author": "hrllobrothers4",
         "name": "Electronic pulsation 2",
+		"remix": {
+			"author": "Decent-Manager-6169",
+			"name": "please someone remix this"
+			"url": "https://www.reddit.com/r/bytebeat/comments/11ud8tv/please_someone_remix_this/"
+		},
         "mode": "Signed Bytebeat",
         "url": "https://www.reddit.com/r/bytebeat/comments/13skeoj/electronic_pulsation_2_more_tools_used/",
         "date": "May 26, 2023",
         "sampleRate": 44100,
         "stereo": true,
-                "big": true,
+        "big": true,
         "file": "hrllobrothers4.js",
         "fileOriginal": true
     },
@@ -6175,7 +6190,7 @@
                 "date": "Apr 16, 2025",
                 "sampleRate": 48000,
                 "codeOriginal": "nSampleCount = 48000 * 30, nFreq = sin( t / 10) * 100. + 500., t * nFreq / nSampleCount * 256 & 128",
-                "codeMinified": "t*(sin(t/10)*100+500)/(48e3*30)*256&128"
+                "codeMinified": "t*(sin(t/10)*100+500)/5625&128"
             }
         ]
     },
@@ -8976,6 +8991,10 @@
                 "fileOriginal": true
 			},
 			{
+				"cover": {
+					"name": "chrmbchrmb - matrix",
+					"url": "https://www.youtube.com/watch?v=_lr-WennzXk"
+				},
                 "url": "https://dollchan.net/btb/res/10665.html#17671",
                 "date": "Oct 1, 2026",
                 "sampleRate": 48000,
