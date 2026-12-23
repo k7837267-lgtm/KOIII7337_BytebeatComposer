@@ -722,7 +722,7 @@
         "children": [
             {
                 "name": "Arpeggios",
-                "description": "Minified By PrincessPriscillaPT",
+                "description": "Minified By PrincessPriscillaPT, Removed 2 Bytes By KOIII7337",
                 "url": "https://reddit.com/r/bytebeat/comments/jm7a7e/arpeggios/",
                 "date": "Nov 1, 2020",
                 "sampleRate": 44100,
@@ -734,11 +734,11 @@
 "][floor(t/2048)%24 + floor(t/8192)%8] - 1",
 ");"
                 ],
-                "codeMinified": "t*2**((\",/38?83/ 38;,38:(/8;@DG? 38;,38:\".charCodeAt(((t>>11)%24+(t>>13&7))&31)-44-1)/12)"
+                "codeMinified": "t*2**((\",/38?83/ 38;,38:(/8;@DG? 38;,38:\".charCodeAt(((t>>11)%24+(t>>13&7))&31)-45)/12)"
             },
             {
                 "name": "pentatonics",
-                "description": "Minified By PrincessPriscillaPT",
+                "description": "Minified By PrincessPriscillaPT, Removed 2 Bytes By KOIII7337",
                 "url": "https://reddit.com/r/bytebeat/comments/jmaj6d/pentatonics/",
                 "date": "Nov 1, 2020",
                 "sampleRate": 44100,
@@ -755,7 +755,7 @@
 "",
 ") * 2 | (t >> (t / 8192));"
                 ],
-               "codeMinified": "t*2**((\":=?ADFIKMPRPMKIFDA?=:8531.,)'%\\\" \\\"%'),.1358\".charCodeAt((t>>13)%42)-46-1)/12)|t>>(t>>13)"
+               "codeMinified": "t*2**((\":=?ADFIKMPRPMKIFDA?=:8531.,)'%\\\" \\\"%'),.1358\".charCodeAt((t>>13)%42)-47)/12)|t>>(t>>13)"
             }
         ]
     },
