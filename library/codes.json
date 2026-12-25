@@ -8192,6 +8192,13 @@
                 "big": true,
                 "file": "UD965-4.js",
                 "fileOriginal": true
+            },
+            {
+                "name": "oh how i love distortion",
+                "date": "Jan 17, 2026",
+                "url": "https://www.bytebeat.cloud/post/ccb98284-f98f-409f-97e2-40f9f463ae8f",
+                "sampleRate": 44100,
+                "codeOriginal": "clip=x=>atan(tanh(x))*128-128,a=b=>clip((atan(tan(t/124*2**(parseInt('ZXWS'[3&t>>13],36)/12)))*3*(1-t%8192/8192)*sin(t*PI/b))+(4*sin(t*PI/2/275)*'01010101010100010001010100000000'[31&t>>13])+(sin(600*cbrt(t%4096)**.25)*4*(1-t%4096/4096)*'1000100010001000100010001111101010101000100010001010100111101101'[63&t>>12])),a([8192,51][1&t>>19])&a(81)"
             }
         ]
     },
@@ -12595,6 +12602,18 @@
             "tt=t*1.2,(sign(sinf((t*2*m[tt>>13&31]) ))*(exp(-tt/16/128%4))+sign(sinf(t*[b,a,g,fs][tt>>16&3]))*(exp(-tt/32/128%4))) /2"
 		]
 	},
+    {
+        "author": [
+			"ThusII",
+			"HamsterGod"
+		],
+		"url": "https://www.bytebeat.cloud/post/125410a6-18ba-4a61-86f7-780aa4d509b8",
+		"description": "Fixed & Retuned On Dec 23, 2026",
+        "date": "Oct 22, 2026",
+        "sampleRate": 48000,
+		"mode": "Floatbeat",
+        "codeOriginal": "(r=t,s=48e3*60/120,b=t/s)?0:a=Array(A=s/1.5).fill(p=0),(a[r%A]=(sin(sin(b*558*PI*2**([5,2,5,10,9,5,0,9,10,5,2,10,9,2,5,5][b*2&15]/12))*PI)*(1-b*2%1)+a[r%A])/2)+sin(cbrt(b%1)*256)/exp(b%1*8)+((p+=random()*2-1-p/4)/4)/exp(b%1*8)*(b&1)+((_=>{f=exp(1-b%1/2);for(i=í=0;i<_.length;i++)í+=sin(sin(x=b*250*PI*2**(_[i]/12))*cos(sin(x*2)*sin(x))*f*PI/2+x)/2*f/_.length;return í/2})([[0,4,7],[-5,-1,2],[-3,4,7],[-7,-3,0]][b/2&3]))"
+	},
 	{
 		"author": "Caseium",
 		"children": [
@@ -12638,5 +12657,25 @@
 		]
 	}
 		]
-			}
+			},
+    {
+        "author": "J2",
+		"name": "Sloppy Joe - Slayr",
+		"url": "https://dollchan.net/btb/res/18581.html#18938",
+        "date": "Nov 30, 2026",
+        "sampleRate": 24500,
+		"mode": "Floatbeat",
+        "file": "J2.js",
+		"fileOriginal": true
+	},
+    {
+        "author": "zbv",
+		"name": "Is this Lofi?",
+		"url": "https://dollchan.net/btb/res/18581.html#19319",
+        "date": "Dec 20, 2026",
+        "sampleRate": 32000,
+		"mode": "Floatbeat",
+        "file": "zbv.js",
+		"fileOriginal": true
+	}
 ]
