@@ -3016,6 +3016,14 @@
 				"codeOriginal": "t/=1.2,b=e=>t/e*1.503*(t>>12&3^(-t>>15)%4)*(((t>>18)%4)+1)&255,s=e=>t/e*1.503*(((t>>18)%4)+1)&255,((b(1)/5+b(2.01)/5+b(4.01)/4+s(4)/5+s(2)/5)/1.2+sin(1000/(t%16384+256)**.04)*48)/1.4+48"
 			},
 			{
+				"name": "The Endless of the Personality",
+				"url": "https://dollchan.net/btb/res/163.html#595",
+				"date": "Mar 12, 2023",
+				"sampleRate": 32000,
+				"file": "hcdphobe.js",
+				"fileOriginal": true
+			},
+			{
 				"name": "TΣLΣѴISIФИ",
 				"remix": {
 					"author": "Chasyxx",
@@ -3033,6 +3041,42 @@
 				"date": "Mar 25, 2023",
 				"sampleRate": 44100,
 				"codeOriginal": "z=0xc0000034,k=4096,u=2*t*1.5**[6,5,4,5][t>>15&3]*z/k&127,v=2*t*1.5**[5,6,5,6,5,6,4,5][t>>13&7]*z/k&127,u+v"
+			},
+			{
+				"name": "logical && and || test 2",
+				"url": "https://dollchan.net/btb/res/163.html#715",
+				"date": "Mar 29, 2023",
+				"sampleRate": 44100,
+				"big": true,
+				"file": "hcdphobe-1.js",
+				"fileOriginal": true
+			},
+			{
+				"name": "the unknown title screen atari base",
+				"url": "https://dollchan.net/btb/res/163.html#722",
+				"date": "Mar 30, 2023",
+				"sampleRate": 44100,
+				"big": true,
+				"file": "hcdphobe-2.js",
+				"fileOriginal": true
+			},
+			{
+				"name": "BYTEBEAT 8-BIT REVOLUTION 2023",
+				"url": "https://dollchan.net/btb/res/163.html#741",
+				"date": "Apr 1, 2023",
+				"sampleRate": 44100,
+				"big": true,
+				"file": "hcdphobe-3.js",
+				"fileOriginal": true
+			},
+			{
+				"name": "Tripany Krark",
+				"url": "https://dollchan.net/btb/res/163.html#931",
+				"date": "Apr 24, 2023",
+				"sampleRate": 44100,
+				"big": true,
+				"file": "hcdphobe-4.js",
+				"fileOriginal": true
 			},
 			{
 				"name": "engine sawer",
@@ -3077,6 +3121,17 @@
 				"sampleRate": 32768,
 				"mode": "Signed Bytebeat",
 				"codeOriginal": "t||(a=b=d=0),d+=(exp(t%8192/2**11.5)-d)/32,clamp=m=>min(127,max(-127,m)),c=m=>{m==NaN?-9e9:m,output=0;for(let i=1;i<(2+(t>>16&3)+(t>>18&3));i++){output+=(t/4.15*i*2**(m/12)&64)/i/d};return output/2},o=c([9,4,2,4][t>>13&3])+(sin((t>>2|0)**3)>.5?32:0)/exp((t+16384)%32768/2**9.5),a+=(e=o-a)/256,b+=(e*2-b),clamp(b)"
+			},
+			{
+				"name": "salinewin.exe - hcdphobe remix",
+				"remix": {
+					"author": "SthephanShi",
+					"name": "Neurofunk",
+					"url": "https://www.reddit.com/r/bytebeat/comments/s0laz2/neurofunk/"
+				},
+				"url": "https://dollchan.net/btb/res/163.html#4715",
+				"date": "Oct 21, 2024",
+				"codeOriginal": "Q=t&4096,min(255,(t*((Q?t%65536<59392?7:t&7:16)^(1&t>>14))>>(3&-t>>(t&2048?2:10))&255)/3.4+(random()/(1+t/64%16)*(e=[32,,64,,,16,32,64][R=7&t>>10]&255))*2+((((F=(Q?7:16)^(1&t>>14))*t/8-(t/64%(W=Q?16:32))&255)/4+((F*t/8+(t/64%(Q?16:32)))&255)/2)/[8,,4,,,16,8,4][R]&255)*3.5+(sin(cbrt(t%4096)*12)*48+48))"
 			},
 			{
 				"name": "Radatad",
@@ -3148,6 +3203,26 @@
                     "g=(t*pow(2,(0x75054970>>((t>>15&7)<<2)&0xF)/12+2)*'00002340'[t>>11&7]/32&15),d+e+f+g"
                 ],
                 "codeMinified": "A=t/16384%1,T=t>>11,d=16*(T/8&1)*(1-A)*sin((t/3%777|0)**3)+48,e=(t*2**(z='07945057'[T>>4&7]/12)*'11022122'[T/2&7]/4&64)/1.5,f=sin(1.7**(-t/1024%32+9))*24,g=t*2**z*'00002340'[T&7]/8&15,d+e+f+g"
+            },
+            {
+                "name": "Trash Remix",
+				"remix": {
+					"author": "hcdphobe",
+					"name": "Hocky-Jumpy",
+					"url": "https://dollchan.net/btb/res/163.html#843"
+				},
+                "url": "https://dollchan.net/btb/res/163.html#857",
+                "date": "Apr 18, 2023",
+                "sampleRate": 15360,
+                "codeOriginal": [
+                    "A=(s=x=>sin(x*PI/128),c=x=>cos(x*PI/128),y=x=>30*sin(1e4/(t%x)),w=[y(32768),y(32768),y(32768),y(6144)][t>>14&3]+32),",
+                    "",
+                    "B=(c=[4,4.5,4,4.5,4,,2,],e=[1*2/1.5,2*2/1.5,,2*2/1.5,2*2,,4*2/1.5,],(t*[c,e][t>>15&1][t>>11&7]&255)*(-t>>3&255)>>10),",
+                    "",
+                    "C=(t*1.01*[1,1*2/3][t>>15&1]),C=(C%256+C%255)/6,",
+                    "",
+                    "D=t*random()&-t>>'6656656656656656'[t>>12&15]&31,A+B+C+D"
+                ]
             },
             {
                 "name": "atari thingy 2 (unfinished full song)",
