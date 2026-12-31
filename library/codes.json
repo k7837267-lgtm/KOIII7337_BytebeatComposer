@@ -1642,14 +1642,14 @@
                 "url": "https://www.reddit.com/r/bytebeat/comments/14je5fs/frodo_and_the_magic_weed/",
                 "date": "Jun 26, 2023",
                 "sampleRate": 48000,
-                "codeOriginal": "sin(t/10*(t&8192?-t>>8&t>>11&19:t>>9&t>>10&15)*(t&1024?t>>11&3:PI))"
+                "codeOriginal": "((4E4/(t&2**13-1)*'1001101110011010'[15&t>>13]&128)+(t*sin(t>>2)*'00100011'[7&t>>14]&128)%256*(-t&2**14-1)/2E4+(t*[1,1.2,1.35,1.5][3&t>>16]>>2&128)+(t/16*'8867'[3&t>>15]*'1232'[3&t>>13]&128))/1.5"
             },
             {
                 "name": "moj pas je se popiškija u cijelu moju kuču",
                 "url": "https://www.reddit.com/r/bytebeat/comments/14kbt4x/moj_pas_je_se_popi%C5%A1kija_u_cijelu_moju_ku%C4%8Du/",
                 "date": "Jun 27, 2023",
                 "sampleRate": 6000,
-                "codeOriginal": "sin(t/10*(t&8192?-t>>8&t>>11&19:t>>9&t>>10&15)*(t&1024?t>>11&3:PI))"
+                "codeOriginal": "tan(600/(t&4095))|t*sin(t)*(1&t>>12)&-t>>4|t>>t*[1,1.2,1.5,1.6,t&16384?1.8:2,1.6,1.5,1.2][7&t>>10]*(t&32768?.9:1)&t>>4"
             },
             {
                 "name": "i just ✨ SHNIPPLED ✨",
@@ -1964,14 +1964,7 @@
                 "date": "Jul 18, 2023",
                 "sampleRate": 32000,
                 "codeOriginal": "r=x=>(t?0:a=Array(8192).fill(0),c=x+a.shift(),a.push(c/1.5),c),l=t/(4+(t>>15&15))*(1+(t>>13&3))*[1,2,4,8][t>>17&3]*4,k=sin(l*PI/127+sin(l*PI/256)+asin(sin(l*PI/32))+acos(cos(l*PI/125)/2)+tanh(tan(l*PI/54))*cos(t*PI/16384)+sign(cos(l*PI/32+1)))*64*1.0001**(-t%8192),r(k)/2-(2.5**(-t/512%32+8)&64)-random()*32*1.0003**(-t%4096)+32"
-            },
-            {
-                "name": "getdolphinedlol type beat",
-                "url": "https://www.reddit.com/r/bytebeat/comments/153i0lm/getdolphinedlol_lilfluffygoattt_type_beat/",
-				"date": "Jul 19, 2023",
-                "sampleRate": 32000,
-                "codeOriginal": "(([t*sin(t>>4),t*sin(t>>2)][t>>14&1]&-t>>7&127)+(t/7*' 4 4 4 6'[t>>13&7]&63)+(a=t*'4523'[t>>16&3]/7,a%190+a%128)/2+(3E4/(t&16383)&64))/1.5"
-            },
+			},
             {
                 "name": "guitar remix of inside castle",
                 "mode": "Signed Bytebeat",
